@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="252" viewBox="0 0 830 252" role="img" aria-labelledby="t d">
+<title id="t">AST-Compressed Code Graphs for Gemma 4 Agents: What a Small Local Model Gains from a Budgeted Repository Map</title><desc id="d">Tree-sitter repository maps, packed under a token budget by score per token, let Gemma 4 E4B localize edited files on SWE-bench Lite with a single T4 GPU.</desc>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#DCE2DA" stroke-width="1"/></pattern></defs>
+<rect width="830" height="252" rx="6" fill="#F7F8F5"/>
+
+<rect x=".5" y=".5" width="829" height="251" rx="6" fill="none" stroke="#C5CDC4"/>
+<text x="28" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="19" fill="#566273">[1]</text>
+<text x="66" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="20" font-weight="600" fill="#1C2430">AST-Compressed Code Graphs for Gemma 4 Agents: What a Small</text>
+<text x="66" y="71" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="20" font-weight="600" fill="#1C2430">Local Model Gains from a Budgeted Repository Map</text>
+<text x="66" y="95" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#566273">Zenodo preprint, 3 November 2026. Gemma 4 Developer Agent Paper Track.</text>
+<path d="M66 113H802" stroke="#C5CDC4" stroke-width="1"/>
+<text x="66" y="147" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="20" fill="#1F4E79"><tspan>max  Σ s</tspan><tspan dy="4" font-size="72%">i</tspan><tspan dy="-4">x</tspan><tspan dy="4" font-size="72%">i</tspan><tspan dy="-4">   subject to   Σ t</tspan><tspan dy="4" font-size="72%">i</tspan><tspan dy="-4">x</tspan><tspan dy="4" font-size="72%">i</tspan><tspan dy="-4"> ≤ B</tspan></text>
+<text x="66" y="175" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1C2430">File Acc@1 of 0.527 at a 2,048-token budget, against 0.380 for snippet RAG (p = 0.004).</text>
+<text x="66" y="198" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#566273">Tree-sitter repository maps, packed under a token budget by score per token, let Gemma 4 E4B localize</text>
+<text x="66" y="218" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#566273">edited files on SWE-bench Lite with a single T4 GPU.</text>
+</svg>

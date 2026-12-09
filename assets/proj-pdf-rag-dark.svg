@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="230" viewBox="0 0 405 230" role="img" aria-labelledby="t d">
+<title id="t">PDF RAG System</title><desc id="d">Question answering over technical PDFs with chunking, re-ranking and grounded answers, running locally on Ollama.</desc>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#1A222B" stroke-width="1"/></pattern></defs>
+<rect width="405" height="230" rx="6" fill="#161C23"/>
+
+<rect x=".5" y=".5" width="404" height="229" rx="6" fill="none" stroke="#2B3541"/>
+<text x="24" y="36" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="19" font-weight="600" fill="#E2E7EC">PDF RAG System</text>
+<text x="24" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">Retrieval-augmented generation, 2025</text>
+<path d="M24 66H381" stroke="#2B3541" stroke-width="1"/>
+<text x="24" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">Question answering over technical PDFs with</text>
+<text x="24" y="107" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">chunking, re-ranking and grounded answers, running</text>
+<text x="24" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">locally on Ollama.</text>
+<text x="24" y="151" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#86B4E0">LangChain, ChromaDB, Ollama, Streamlit</text>
+<text x="24" y="195" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="14" fill="#6FCDC4">Answer grounding of about 0.89 at roughly 1.8 s</text>
+<text x="24" y="214" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="14" fill="#6FCDC4">per query.</text>
+</svg>

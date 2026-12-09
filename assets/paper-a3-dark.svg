@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="246" viewBox="0 0 830 246" role="img" aria-labelledby="t d">
+<title id="t">An Empirical Study of Adaptive Activation Attention (A³)</title><desc id="d">A learnable, input-dependent activation replaces the fixed softmax in Transformer attention, using a gated score matrix and a context-conditioned bias.</desc>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#1A222B" stroke-width="1"/></pattern></defs>
+<rect width="830" height="246" rx="6" fill="#161C23"/>
+
+<rect x=".5" y=".5" width="829" height="245" rx="6" fill="none" stroke="#2B3541"/>
+<text x="28" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="19" fill="#8E9AA8">[3]</text>
+<text x="66" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="20" font-weight="600" fill="#E2E7EC">An Empirical Study of Adaptive Activation Attention (A³)</text>
+<text x="66" y="68" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E9AA8">Zenodo preprint, May 2026, version 1.0.</text>
+<path d="M66 86H802" stroke="#2B3541" stroke-width="1"/>
+<text x="66" y="120" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="20" fill="#86B4E0"><tspan>f</tspan><tspan dy="4" font-size="72%">θ</tspan><tspan dy="-4">(S, c) = softmax(S ⊙ G + B)</tspan></text>
+<text x="66" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E2E7EC">The output is a valid distribution for every parameter setting, and softmax is recovered exactly</text>
+<text x="66" y="169" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E2E7EC">at default initialization (both proved).</text>
+<text x="66" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E9AA8">A learnable, input-dependent activation replaces the fixed softmax in Transformer attention, using a</text>
+<text x="66" y="212" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E9AA8">gated score matrix and a context-conditioned bias.</text>
+</svg>

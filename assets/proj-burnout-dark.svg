@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="230" viewBox="0 0 405 230" role="img" aria-labelledby="t d">
+<title id="t">BurnoutCompass AI</title><desc id="d">Burnout risk monitoring from workload, survey and lifestyle signals, with SHAP explanations for each prediction.</desc>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#1A222B" stroke-width="1"/></pattern></defs>
+<rect width="405" height="230" rx="6" fill="#161C23"/>
+
+<rect x=".5" y=".5" width="404" height="229" rx="6" fill="none" stroke="#2B3541"/>
+<text x="24" y="36" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="19" font-weight="600" fill="#E2E7EC">BurnoutCompass AI</text>
+<text x="24" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">ML product with live demo, 2025</text>
+<path d="M24 66H381" stroke="#2B3541" stroke-width="1"/>
+<text x="24" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">Burnout risk monitoring from workload, survey and</text>
+<text x="24" y="107" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">lifestyle signals, with SHAP explanations for each</text>
+<text x="24" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">prediction.</text>
+<text x="24" y="151" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#86B4E0">XGBoost, FastAPI, React, Docker</text>
+<text x="24" y="214" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="14" fill="#6FCDC4">98.5% test accuracy and ROC-AUC of about 0.992.</text>
+</svg>

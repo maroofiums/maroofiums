@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="252" viewBox="0 0 830 252" role="img" aria-labelledby="t d">
+<title id="t">QuerySmith: Fine-Tuning Phi-4-mini for Text-to-SQL Generation with CPU-Efficient Partial-Residual Quantization</title><desc id="d">Block quantization with a low-rank SVD correction of the residual, exported to Q4_K_M and served with llama.cpp on CPU.</desc>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#DCE2DA" stroke-width="1"/></pattern></defs>
+<rect width="830" height="252" rx="6" fill="#F7F8F5"/>
+
+<rect x=".5" y=".5" width="829" height="251" rx="6" fill="none" stroke="#C5CDC4"/>
+<text x="28" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="19" fill="#566273">[2]</text>
+<text x="66" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="20" font-weight="600" fill="#1C2430">QuerySmith: Fine-Tuning Phi-4-mini for Text-to-SQL Generation</text>
+<text x="66" y="71" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="20" font-weight="600" fill="#1C2430">with CPU-Efficient Partial-Residual Quantization</text>
+<text x="66" y="95" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#566273">Zenodo, 2026.</text>
+<path d="M66 113H802" stroke="#C5CDC4" stroke-width="1"/>
+<text x="66" y="147" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="20" fill="#1F4E79"><tspan>Ŵ = Q(W) + U</tspan><tspan dy="4" font-size="72%">r</tspan><tspan dy="-4">Σ</tspan><tspan dy="4" font-size="72%">r</tspan><tspan dy="-4">V</tspan><tspan dy="4" font-size="72%">r</tspan><tspan dy="-10" font-size="72%">T</tspan><tspan dy="6">,    r = 8</tspan></text>
+<text x="66" y="175" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1C2430">0.743 accuracy at 22.3 ms per token, 6.6× faster and 4.2× smaller than the FP32 baseline.</text>
+<text x="66" y="198" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#566273">Block quantization with a low-rank SVD correction of the residual, exported to Q4_K_M and served with</text>
+<text x="66" y="218" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#566273">llama.cpp on CPU.</text>
+</svg>

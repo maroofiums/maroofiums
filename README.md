@@ -1,116 +1,205 @@
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Muhammad Maroof, @maroofiums. Typed introduction and a training-loss figure." width="830">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6a0dad&height=350&section=header&text=M.%20Maroof&fontSize=90&fontColor=ffffff&fontAlignY=42&desc=AI%2FML%20Engineer%20%7C%20Backend%20Developer&descAlignY=65&descSize=28&animation=fadeIn" />
- 
+<a href="#abstract">Abstract</a> | <a href="#research">Research</a> | <a href="#selected-projects">Projects</a> | <a href="#stack">Stack</a> | <a href="#activity">Activity</a> | <a href="#contact">Contact</a>
 </div>
 
-<div align="center">
+## Abstract
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6a0dad&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer+%7C+Backend+Developer;Building+ML+Systems+%26+Backend+APIs;LangChain+%7C+RAG+%7C+PyTorch+%7C+FastAPI+%7C+Django;On+the+path+to+ML+Engineer+%E2%86%92+ML+Researcher)](https://git.io/typing-svg)
+I am a machine learning engineer who works on language models that have to run on modest hardware. My preprints cover CPU-side quantization for text-to-SQL, repository maps that help a small local model find the code it needs to edit, and a learned replacement for the softmax in attention. Around that research I build the services that make models usable: retrieval systems, inference APIs and small full-stack products.
 
-</div>
+## Research
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paper-astgraph-dark.svg">
+  <img src="assets/paper-astgraph-light.svg" alt="AST-Compressed Code Graphs for Gemma 4 Agents" width="830">
+</picture>
 
-# Hi there, I'm Maroof
+<a href="https://zenodo.org/records/23927442">Preprint</a> &nbsp;|&nbsp; <a href="https://github.com/maroofiums/astgraph-gemma">Code and data</a>
 
-I am an AI/ML developer focused on building strong foundations in mathematics, backend systems, and applied machine learning. My goal is to understand how core concepts in math and computer science translate into real-world applications and to use that understanding to build practical, efficient, and scalable systems. I spend most of my time learning and strengthening fundamentals rather than rushing into advanced tools, because I believe strong basics lead to long-term growth. I am currently improving my skills in Python programming, data structures, and problem-solving while also studying key mathematical areas like linear algebra, probability, and calculus, which are essential for understanding machine learning models. Alongside this, I am learning backend development concepts such as APIs, databases, and system design to understand how full applications are built and deployed. In machine learning, I am exploring both theory and implementation by working on small projects, experimenting with models, and learning how training and evaluation processes work. My interest lies in connecting all these areas math, machine learning, and backend engineering to build complete, real-world AI systems. My long-term goal is to become a skilled AI engineer who can design, develop, and deploy intelligent solutions. I am continuously learning, practicing, and improving every day with consistency and discipline.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paper-querysmith-dark.svg">
+  <img src="assets/paper-querysmith-light.svg" alt="QuerySmith: text-to-SQL with partial-residual quantization" width="830">
+</picture>
 
-- 🎓 **Studying** Software Engineering at MITI (expected graduation: Oct 2027)
-- 🔭 **Currently building** [Velox](https://github.com/maroofiums/velox) and progressing through my ML roadmap
-- 🧠 **Currently learning** Computer Vision, DSA, MLOps, and Reinforcement Learning
-- 🌍 **Based in** Karachi, Pakistan
-- 💬 **Ask me about** building AI pipelines, RAG systems, and scalable FastAPI backends
-- 📫 **Reach me at** [maroof96965@gmail.com](mailto:maroof96965@gmail.com)
-- 🖥️ **Portfolio** [maroofiums.vercel.app](https://maroofiums.vercel.app)
+<a href="https://zenodo.org/records/23000490">Preprint</a> &nbsp;|&nbsp; <a href="https://huggingface.co/maroof2424/Edge4-SQL-CPU-Q4_K_M">Model</a> &nbsp;|&nbsp; <a href="https://www.kaggle.com/code/maroofiums/text-to-sql-phi4-mini-qlora/">Notebook</a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paper-a3-dark.svg">
+  <img src="assets/paper-a3-light.svg" alt="An Empirical Study of Adaptive Activation Attention" width="830">
+</picture>
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=maroofiums">
-    <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" />
-  </a>
-</p>
+<a href="https://zenodo.org/records/20364414">Preprint</a> &nbsp;|&nbsp; <a href="https://github.com/maroofiums/A3-Attention">Code</a> &nbsp;|&nbsp; <a href="https://www.kaggle.com/code/maroofiums/a-attention">Notebook</a>
 
+## Selected projects
 
----
+<table>
+<tr>
+<td>
 
-## 📌 About Me
+<a href="https://github.com/maroofiums/CognifyAI">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-cognifyai-dark.svg">
+  <img src="assets/proj-cognifyai-light.svg" alt="CognifyAI. Open the repository." width="400">
+</picture>
+</a>
 
-- 🌱 I'm currently learning Machine Learning, Deep Learning, and System Design  
-- 👯 I'm looking to collaborate on real-world AI/ML and FastAPI backend projects  
-- 🤝 I'm looking for help with scalable ML systems and production-level deployment  
-- 🚀 I enjoy building end-to-end AI systems from data to deployment  
+</td>
+<td>
 
----
+<a href="https://github.com/maroofiums/PDF-RAG-System">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-pdf-rag-dark.svg">
+  <img src="assets/proj-pdf-rag-light.svg" alt="PDF RAG System. Open the repository." width="400">
+</picture>
+</a>
 
-## 🧠 My Focus Areas
+</td>
+</tr>
+<tr>
+<td>
 
-- Machine Learning & Deep Learning  
-- Backend Development (FastAPI)  
-- MLOps & Model Deployment  
-- Data Science & Analytics  
-- Open Source Contribution  
+<a href="https://github.com/maroofiums/Burnout-Prediction">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-burnout-dark.svg">
+  <img src="assets/proj-burnout-light.svg" alt="BurnoutCompass AI. Open the repository." width="400">
+</picture>
+</a>
 
----
+</td>
+<td>
 
-## 📊 GitHub Stats
+<a href="https://github.com/maroofiums/LayaFlow">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-layaflow-dark.svg">
+  <img src="assets/proj-layaflow-light.svg" alt="LayaFlow. Open the repository." width="400">
+</picture>
+</a>
 
-<div align="center">
+</td>
+</tr>
+<tr>
+<td>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maroofiums&theme=transparent" width="100%"/>
+<a href="https://github.com/maroofiums/Pneumonia-Detection">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-pneumonia-dark.svg">
+  <img src="assets/proj-pneumonia-light.svg" alt="Pneumonia Detection. Open the repository." width="400">
+</picture>
+</a>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maroofiums&theme=transparent" width="32%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=maroofiums&theme=transparent" width="32%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maroofiums&theme=transparent" width="32%"/>
+</td>
+<td>
 
-</div>
+<a href="https://github.com/maroofiums/Neural-Network-From-Scratch">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-nn-scratch-dark.svg">
+  <img src="assets/proj-nn-scratch-light.svg" alt="Neural Network from Scratch. Open the repository." width="400">
+</picture>
+</a>
 
----
+</td>
+</tr>
+</table>
 
-## 📈 Contribution Activity
+BurnoutCompass AI also has a [live demo](https://burnout-compass.vercel.app/).
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=maroofiums&bg_color=1c1917&color=6a0dad&line=6a0dad&point=ffffff&area_color=6a0dad&area=true&hide_border=true&title_color=6a0dad" width="100%"/>
+<details>
+<summary>All projects by area</summary>
 
----
+**Language models and retrieval**
 
-## 🔥 Streak Statistics
+- [Edge4-SQL](https://huggingface.co/maroof2424/Edge4-SQL-CPU-Q4_K_M): CPU text-to-SQL with Phi-4-mini, QLoRA and llama.cpp
+- [ASTGraph-Gemma](https://github.com/maroofiums/astgraph-gemma): budgeted code maps for local agents
+- [AI Research Assistant](https://github.com/maroofiums/AI-Research-Assistant): local RAG over research papers
+- [PDF RAG System](https://github.com/maroofiums/PDF-RAG-System): grounded answers over technical PDFs
+- [AI Study Assistant](https://github.com/maroofiums/AI_Study_Assistant): flashcards and summaries from course material
+- [Resume Screening System](https://github.com/maroofiums/Resume-Screening-System): embedding-based CV ranking
+- [General Health Chatbot](https://github.com/maroofiums/General_Health_Chatbot): guardrailed health information agent
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=maroofiums&theme=transparent&hide_border=true&ring=6a0dad&fire=6a0dad&currStreakLabel=6a0dad&sideLabels=6a0dad&dates=ffffff&sideNums=ffffff&currStreakNum=ffffff&stroke=6a0dad&background=1c1917"/>
-</p>
+**Backend systems and APIs**
 
----
+- [LayaFlow](https://github.com/maroofiums/LayaFlow): decision and workflow engine
+- [CognifyAI](https://github.com/maroofiums/CognifyAI): AI code review platform
+- [BurnoutCompass AI](https://github.com/maroofiums/Burnout-Prediction): burnout risk prediction with SHAP
+- [Smart Task Manager](https://github.com/maroofiums/smart_task_manager): NLP task prioritization
+- [Stock Price Tracker API](https://github.com/maroofiums/Stock-Price-Tracker-API): quotes and technical indicators
+- [Loan Prediction API](https://github.com/maroofiums/loan-prediction-api): credit risk scoring service
+- [Math2Sound](https://github.com/maroofiums/Math2Sound): turns functions into sound
 
-## 📅 Contribution Calendar
+**Deep learning**
 
-<img src="https://ghchart.rshah.org/6a0dad/maroofiums" width="100%"/>
+- [Movie Recommender](https://github.com/maroofiums/Movie-Recommender): Siamese sentence-transformer recommender
+- [SmartRec](https://github.com/maroofiums/SmartRec): hybrid collaborative and content recommender
+- [Environmental Sound Classification](https://github.com/maroofiums/Environmental-Sound-Classification): log-mel CNN on ESC-50
+- [News Classification](https://github.com/maroofiums/News-Classification): bidirectional LSTM on AG News
+- [Emotion Classification](https://github.com/maroofiums/Emotion-Classification): attention BiLSTM for text emotion
+- [Pneumonia Detection](https://github.com/maroofiums/Pneumonia-Detection): chest X-ray classifier with Grad-CAM
+- [Face Mask Detection](https://github.com/maroofiums/Face-Mask-Detection): real-time detection with MobileNetV2
+- [Human Activity Recognition](https://github.com/maroofiums/HAR-Activity-Recognition): CNN-LSTM on sensor data
+- [Image Classification](https://github.com/maroofiums/Images-Classification): EfficientNet service with FastAPI
+- [Face Detection](https://github.com/maroofiums/Face-Detection): OpenCV and FastAPI face localization
+- [MNIST Digit Classifier](https://github.com/maroofiums/MNIST-Digit-Classifier): CNN with a drawing canvas
+- [BERT News Topic Classifier](https://github.com/maroofiums/News-Topic-Classification-using-BERT): fine-tuned BERT on BBC News
+- [Neural Network from Scratch](https://github.com/maroofiums/Neural-Network-From-Scratch): NumPy autograd and optimizers
 
----
+**Machine learning and data science**
 
-## 🔗 Connect With Me
+- [Customer Churn Prediction](https://github.com/maroofiums/Customer-Churn-Prediction): XGBoost with SMOTE and Optuna
+- [Student Score Prediction](https://github.com/maroofiums/Student_Score_Prediction): ridge regression with interactions
+- [CO2 Emissions Prediction](https://github.com/maroofiums/CO2_Emission_by_Countries): random forest regression
+- [Customer Segmentation](https://github.com/maroofiums/Clustering-Mall-Customer): K-Means with silhouette analysis
+- [Sentiment Dashboard](https://github.com/maroofiums/Sentiment-Dashboard): real-time and batch sentiment in Streamlit
+- [Sentiment Analysis Tool](https://github.com/maroofiums/Sentiment-Analysis): polarity and emotion scoring
+- [DataTool](https://github.com/maroofiums/datatool): automated exploratory data analysis
+- [Mobile Addiction Prediction](https://github.com/maroofiums/Predict_youth_phone_addict): random forest with SHAP
 
-<p align="left">
-  <a href="https://github.com/maroofiums">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/maroofiums">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.kaggle.com/maroofiums">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/maroofiums">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-  <a href="https://maroofiums.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-6a0dad?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
+**Embedded hardware**
 
----
+- [Smart Radar Security System](https://github.com/maroofiums/Smart-Radar-Security-System): ESP32 sweep radar with Kalman filtering
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6a0dad&height=100&section=footer" />
-</div>
+</details>
 
+## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Technical stack grouped by role: modeling, inference, retrieval, backend, interfaces." width="830">
+</picture>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats-dark.svg">
+  <img src="assets/generated/stats-light.svg" alt="GitHub record: repositories, languages by code volume and contribution streak." width="830">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maroofiums/maroofiums/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/maroofiums/maroofiums/output/github-snake.svg" alt="Contribution graph with a snake eating the contributions" width="830">
+</picture>
+
+**Recently pushed**
+
+<!-- RECENT:START -->
+| Repository | Language | Last push |
+| --- | --- | --- |
+| [**Multi-Model-Inference-Server**](https://github.com/maroofiums/Multi-Model-Inference-Server) | Python | 08 Dec 2026 |
+| [**Universal-Development-Ecosystem**](https://github.com/maroofiums/Universal-Development-Ecosystem) | - | 02 Dec 2026 |
+| [**santa-elf-calculator**](https://github.com/maroofiums/santa-elf-calculator) | Python | 24 Nov 2026 |
+| [**BizPilot-AI**](https://github.com/maroofiums/BizPilot-AI) | Python | 18 Nov 2026 |
+| [**Assistant**](https://github.com/maroofiums/Assistant) | Python | 13 Nov 2026 |
+| [**Transformer-from-Scratch**](https://github.com/maroofiums/Transformer-from-Scratch) | Python | 04 Nov 2026 |
+<!-- RECENT:END -->
+
+## Contact
+
+- Email: [maroofiums@gmail.com](mailto:maroofiums@gmail.com)
+- LinkedIn: [linkedin.com/in/maroofiums](https://www.linkedin.com/in/maroofiums/)
+- Kaggle: [kaggle.com/maroofiums](https://www.kaggle.com/maroofiums)
+- LeetCode: [leetcode.com/u/maroofiums](https://leetcode.com/u/maroofiums/)
+- Hugging Face: [huggingface.co/maroof2424](https://huggingface.co/maroof2424)
+- Portfolio: [maroofiums.vercel.app](https://maroofiums.vercel.app)
