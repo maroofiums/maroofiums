@@ -94,19 +94,32 @@ def language_shares(repos):
     return [(k, 100.0 * v / total) for k, v in ranked], mode
 
 
-def calendar_graphql():
+def year_ranges(created_year):
+    now = dt.datetime.now(dt.timezone.utc)
+    return [(y, f"{y}-01-01", f"{y}-12-31") for y in range(created_year, now.year + 1)]
+
+
+def calendar_graphql(created_year):
+    """GraphQL returns at most one year per query, so fetch each year and merge."""
     q = (
-        "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{"
+        "query($u:String!,$from:DateTime!,$to:DateTime!){user(login:$u){"
+        "contributionsCollection(from:$from,to:$to){contributionCalendar{"
         "weeks{contributionDays{date contributionCount}}}}}}"
     )
-    raw = request("https://api.github.com/graphql", {"query": q, "variables": {"u": USER}})
-    weeks = json.loads(raw)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-    return sorted((d["date"], d["contributionCount"]) for w in weeks for d in w["contributionDays"])
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    days = {}
+    for y, a, b in year_ranges(created_year):
+        to = min(f"{b}T23:59:59Z", now)
+        raw = request("https://api.github.com/graphql", {
+            "query": q, "variables": {"u": USER, "from": f"{a}T00:00:00Z", "to": to}})
+        cal = json.loads(raw)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+        for w in cal["weeks"]:
+            for d in w["contributionDays"]:
+                days[d["date"]] = d["contributionCount"]
+    return sorted(days.items())
 
 
-def calendar_scrape():
-    """Public fallback: parse the contribution calendar HTML (no token needed)."""
-    h = request(f"https://github.com/users/{USER}/contributions", accept="text/html")
+def parse_calendar_html(h):
     cells = {}
     for tag in re.findall(r"<td[^>]*ContributionCalendar-day[^>]*>", h):
         d = re.search(r'data-date="([^"]+)"', tag)
@@ -118,13 +131,22 @@ def calendar_scrape():
         if ident in cells:
             m = re.match(r"(\d+)\s+contribution", text)
             days[cells[ident]] = int(m.group(1)) if m else 0
+    return days
+
+
+def calendar_scrape(created_year):
+    """Public fallback: parse the contribution calendar HTML, one year per request."""
+    days = {}
+    for y, a, b in year_ranges(created_year):
+        h = request(f"https://github.com/users/{USER}/contributions?from={a}&to={b}", accept="text/html")
+        days.update(parse_calendar_html(h))
     return sorted(days.items())
 
 
-def get_calendar():
+def get_calendar(created_year):
     for name, fn in (("graphql", calendar_graphql), ("html", calendar_scrape)):
         try:
-            cal = fn()
+            cal = fn(created_year)
             if cal:
                 print(f"calendar via {name}: {len(cal)} days")
                 return cal
@@ -177,7 +199,7 @@ def stats_figure(t, user, repos, langs, mode, cal):
     rows = [
         (f'{user["public_repos"]:,}', "public repositories"),
         (str(PREPRINTS), "preprints on Zenodo"),
-        (f"{total:,}" if total is not None else "n/a", "contributions in the last year"),
+        (f"{total:,}" if total is not None else "n/a", "contributions, all time"),
         (str(created), "on GitHub since"),
     ]
     for i, (val, lab) in enumerate(rows):
@@ -272,7 +294,10 @@ def main():
     user = fetch_user()
     repos = fetch_repos()
     langs, mode = language_shares(repos)
-    cal = get_calendar()
+    created_year = int(user["created_at"][:4])
+    cal = get_calendar(created_year)
+    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    cal = [(d, c) for d, c in cal if d <= today]  # drop days that have not happened yet
     for name, t in THEMES.items():
         write(OUT / f"stats-{name}.svg", stats_figure(t, user, repos, langs, mode, cal))
     update_readme(recent_table(repos))

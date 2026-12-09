@@ -7,7 +7,7 @@
 <text x="28" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="15" fill="#8E9AA8">Record</text><path d="M28 54H228" stroke="#2B3541" stroke-width="1"/>
 <text x="28" y="88" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="24" fill="#E2E7EC">138</text><text x="28" y="103" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">public repositories</text>
 <text x="28" y="132" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="24" fill="#E2E7EC">3</text><text x="28" y="147" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">preprints on Zenodo</text>
-<text x="28" y="176" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="24" fill="#E2E7EC">2,300</text><text x="28" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">contributions in the last year</text>
+<text x="28" y="176" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="24" fill="#E2E7EC">3,235</text><text x="28" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">contributions, all time</text>
 <text x="28" y="220" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="24" fill="#E2E7EC">2024</text><text x="28" y="235" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">on GitHub since</text>
 <path d="M258 28V222" stroke="#1A222B" stroke-width="1"/>
 <text x="288" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="15" fill="#8E9AA8">Languages by repository</text><path d="M288 54H550" stroke="#2B3541" stroke-width="1"/>
@@ -19,8 +19,8 @@
 <text x="288" y="211" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">C++</text><rect x="386" y="202" width="120" height="8" rx="2" fill="#1A222B"/><rect x="386" y="202" width="3.5" height="8" rx="2" fill="#86B4E0"><animate attributeName="width" from="0" to="3.5" dur="1.1s" fill="freeze"/></rect><text x="516" y="211" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">2%</text>
 <path d="M568 28V222" stroke="#1A222B" stroke-width="1"/>
 <text x="598" y="44" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="15" fill="#8E9AA8">Streak</text><path d="M598 54H802" stroke="#2B3541" stroke-width="1"/>
-<text x="598" y="92" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="34" fill="#6FCDC4">367</text><text x="598" y="110" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">days, current</text>
-<text x="706" y="92" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="34" fill="#6FCDC4">367</text><text x="706" y="110" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">days, longest</text>
+<text x="598" y="92" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="34" fill="#6FCDC4">516</text><text x="598" y="110" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">days, current</text>
+<text x="706" y="92" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="34" fill="#6FCDC4">516</text><text x="706" y="110" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">days, longest</text>
 <rect x="598" y="172" width="9" height="9" rx="1.5" fill="#2f4d51"/>
 <rect x="598" y="183" width="9" height="9" rx="1.5" fill="#447878"/>
 <rect x="598" y="194" width="9" height="9" rx="1.5" fill="#2f4d51"/>
@@ -146,6 +146,6 @@
 <rect x="796" y="128" width="9" height="9" rx="1.5" fill="#447878"/>
 <rect x="796" y="139" width="9" height="9" rx="1.5" fill="#2f4d51"/>
 <rect x="796" y="150" width="9" height="9" rx="1.5" fill="#2f4d51"/>
-<rect x="796" y="161" width="9" height="9" rx="1.5" fill="#1A222B"/>
+<rect x="796" y="161" width="9" height="9" rx="1.5" fill="#2f4d51"/>
 <text x="598" y="236" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="11" fill="#8E9AA8">Fig. 2  Last 18 weeks of activity.</text>
 </svg>
