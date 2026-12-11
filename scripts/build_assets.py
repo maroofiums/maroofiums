@@ -64,46 +64,61 @@ PAPERS = [
 
 PROJECTS = [
     dict(
-        slug="proj-cognifyai", name="CognifyAI", kind="AI code analysis platform, 2025",
-        desc="Automated code review with AST structural analysis and LLM critiques "
-             "of pull requests, behind a FastAPI engine and a React frontend.",
-        tech="FastAPI, React, LangChain, Mistral, Docker",
-        metric="Bug detection precision of about 0.82 on 500 pull requests.",
+        slug="proj-transformer", name="Transformer from Scratch", kind="Deep learning fundamentals",
+        desc="English to French translation with an encoder-decoder Transformer: "
+             "self-attention, sinusoidal positions, causal and padding masks, "
+             "teacher forcing and greedy decoding.",
+        tech="PyTorch, Hugging Face Datasets",
+        metric="Every component written by hand, from attention to decoding.",
     ),
     dict(
-        slug="proj-pdf-rag", name="PDF RAG System", kind="Retrieval-augmented generation, 2025",
-        desc="Question answering over technical PDFs with chunking, re-ranking and "
-             "grounded answers, running locally on Ollama.",
-        tech="LangChain, ChromaDB, Ollama, Streamlit",
-        metric="Answer grounding of about 0.89 at roughly 1.8 s per query.",
+        slug="proj-artificial-life", name="Artificial Life", kind="Evolution simulation",
+        desc="Multi-species ecosystem of herbivores, carnivores, omnivores and "
+             "scavengers, each steered by a neural brain that mutates between generations.",
+        tech="Python, NumPy, Matplotlib, pytest",
+        metric="Population accounting verified on 3 seeds; stable predator coexistence is still open.",
     ),
     dict(
-        slug="proj-burnout", name="BurnoutCompass AI", kind="ML product with live demo, 2025",
-        desc="Burnout risk monitoring from workload, survey and lifestyle signals, "
-             "with SHAP explanations for each prediction.",
-        tech="XGBoost, FastAPI, React, Docker",
-        metric="98.5% test accuracy and ROC-AUC of about 0.992.",
+        slug="proj-cognifyai", name="CognifyAI", kind="Code analysis platform",
+        desc="Submitted code passes through a six-stage pipeline: syntax, bugs, "
+             "security, complexity, optimization and docstrings.",
+        tech="FastAPI, React, TypeScript, PostgreSQL, LangChain",
+        metric="Runs fully locally in deterministic mode; LLM enrichment is optional.",
     ),
     dict(
-        slug="proj-layaflow", name="LayaFlow", kind="Workflow engine, 2026",
+        slug="proj-resume-screening", name="AI Resume Screening Platform", kind="Full-stack product",
+        desc="Resumes are parsed, embedded with sentence-transformers and ranked "
+             "by background Celery workers behind a Django REST API.",
+        tech="Django REST Framework, Celery, Redis, React, Docker",
+        metric="Role-based access for candidates and employers, with CSV export.",
+    ),
+    dict(
+        slug="proj-movie-recommender", name="Movie Recommender", kind="Semantic retrieval",
+        desc="A Siamese transformer trained with cosine contrastive loss, with "
+             "embeddings indexed in FAISS for fast top-K search behind FastAPI.",
+        tech="PyTorch, Transformers, FAISS, FastAPI, Docker",
+        metric="Treats recommendation as metric learning, not classification.",
+    ),
+    dict(
+        slug="proj-har", name="Human Activity Recognition", kind="Time-series deep learning",
+        desc="A hybrid CNN and bidirectional LSTM on raw accelerometer and gyroscope "
+             "signals from the UCI HAR dataset, with experiments tracked in MLflow.",
+        tech="PyTorch, MLflow",
+        metric="Validation split by subject ID, so overlapping windows never leak.",
+    ),
+    dict(
+        slug="proj-pneumonia", name="Pneumonia Detection", kind="Medical imaging",
+        desc="Chest X-ray classifier built with transfer learning, with Grad-CAM "
+             "heatmaps that show which regions drive each prediction.",
+        tech="PyTorch, Grad-CAM",
+        metric="Heatmaps make every prediction inspectable.",
+    ),
+    dict(
+        slug="proj-layaflow", name="LayaFlow", kind="Workflow engine",
         desc="Decision and workflow engine with DAG execution, async task queues, "
              "audit trails and automated escalation.",
         tech="FastAPI, SQLAlchemy, Celery, PostgreSQL, Docker",
-        metric="About 1,200 operations per second at P99 latency near 18 ms.",
-    ),
-    dict(
-        slug="proj-pneumonia", name="Pneumonia Detection", kind="Medical imaging, 2024",
-        desc="ResNet-50 chest X-ray classifier with focal loss for class imbalance "
-             "and Grad-CAM heatmaps that show where the model looks.",
-        tech="PyTorch, ResNet-50, Grad-CAM, Streamlit",
-        metric="Recall of about 96.2% and test accuracy of about 93.8%.",
-    ),
-    dict(
-        slug="proj-nn-scratch", name="Neural Network from Scratch", kind="Fundamentals, 2024",
-        desc="Deep learning framework in pure NumPy with automatic differentiation, "
-             "backpropagation, Adam and SGD, validated by gradient checks.",
-        tech="Python, NumPy",
-        metric="About 95.4% on MNIST without PyTorch or TensorFlow.",
+        metric="An audit trail on every decision.",
     ),
 ]
 

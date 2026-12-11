@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="249" viewBox="0 0 405 249" role="img" aria-labelledby="t d">
+<title id="t">Movie Recommender</title><desc id="d">A Siamese transformer trained with cosine contrastive loss, with embeddings indexed in FAISS for fast top-K search behind FastAPI.</desc>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#1A222B" stroke-width="1"/></pattern></defs>
+<rect width="405" height="249" rx="6" fill="#161C23"/>
+
+<rect x=".5" y=".5" width="404" height="248" rx="6" fill="none" stroke="#2B3541"/>
+<text x="24" y="36" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="19" font-weight="600" fill="#E2E7EC">Movie Recommender</text>
+<text x="24" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8E9AA8">Semantic retrieval</text>
+<path d="M24 66H381" stroke="#2B3541" stroke-width="1"/>
+<text x="24" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">A Siamese transformer trained with cosine</text>
+<text x="24" y="107" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">contrastive loss, with embeddings indexed in FAISS</text>
+<text x="24" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E2E7EC">for fast top-K search behind FastAPI.</text>
+<text x="24" y="151" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#86B4E0">PyTorch, Transformers, FAISS, FastAPI, Docker</text>
+<text x="24" y="214" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="14" fill="#6FCDC4">Treats recommendation as metric learning, not</text>
+<text x="24" y="233" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="14" fill="#6FCDC4">classification.</text>
+</svg>

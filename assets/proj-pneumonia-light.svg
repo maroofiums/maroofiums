@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="405" height="230" viewBox="0 0 405 230" role="img" aria-labelledby="t d">
-<title id="t">Pneumonia Detection</title><desc id="d">ResNet-50 chest X-ray classifier with focal loss for class imbalance and Grad-CAM heatmaps that show where the model looks.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="249" viewBox="0 0 405 249" role="img" aria-labelledby="t d">
+<title id="t">Pneumonia Detection</title><desc id="d">Chest X-ray classifier built with transfer learning, with Grad-CAM heatmaps that show which regions drive each prediction.</desc>
 <defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#DCE2DA" stroke-width="1"/></pattern></defs>
-<rect width="405" height="230" rx="6" fill="#F7F8F5"/>
+<rect width="405" height="249" rx="6" fill="#F7F8F5"/>
 
-<rect x=".5" y=".5" width="404" height="229" rx="6" fill="none" stroke="#C5CDC4"/>
+<rect x=".5" y=".5" width="404" height="248" rx="6" fill="none" stroke="#C5CDC4"/>
 <text x="24" y="36" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="19" font-weight="600" fill="#1C2430">Pneumonia Detection</text>
-<text x="24" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#566273">Medical imaging, 2024</text>
+<text x="24" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#566273">Medical imaging</text>
 <path d="M24 66H381" stroke="#C5CDC4" stroke-width="1"/>
-<text x="24" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1C2430">ResNet-50 chest X-ray classifier with focal loss for</text>
-<text x="24" y="107" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1C2430">class imbalance and Grad-CAM heatmaps that show</text>
-<text x="24" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1C2430">where the model looks.</text>
-<text x="24" y="151" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F4E79">PyTorch, ResNet-50, Grad-CAM, Streamlit</text>
-<text x="24" y="195" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="14" fill="#23706A">Recall of about 96.2% and test accuracy of about</text>
-<text x="24" y="214" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="14" fill="#23706A">93.8%.</text>
+<text x="24" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1C2430">Chest X-ray classifier built with transfer learning,</text>
+<text x="24" y="107" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1C2430">with Grad-CAM heatmaps that show which regions drive</text>
+<text x="24" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1C2430">each prediction.</text>
+<text x="24" y="151" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F4E79">PyTorch, Grad-CAM</text>
+<text x="24" y="233" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="14" fill="#23706A">Heatmaps make every prediction inspectable.</text>
 </svg>

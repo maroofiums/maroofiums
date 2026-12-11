@@ -40,6 +40,28 @@ I am a machine learning engineer who works on language models that have to run o
 <tr>
 <td>
 
+<a href="https://github.com/maroofiums/Transformer-from-Scratch">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-transformer-dark.svg">
+  <img src="assets/proj-transformer-light.svg" alt="Transformer from Scratch. Open the repository." width="400">
+</picture>
+</a>
+
+</td>
+<td>
+
+<a href="https://github.com/maroofiums/Artificial-Life">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-artificial-life-dark.svg">
+  <img src="assets/proj-artificial-life-light.svg" alt="Artificial Life. Open the repository." width="400">
+</picture>
+</a>
+
+</td>
+</tr>
+<tr>
+<td>
+
 <a href="https://github.com/maroofiums/CognifyAI">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/proj-cognifyai-dark.svg">
@@ -50,10 +72,10 @@ I am a machine learning engineer who works on language models that have to run o
 </td>
 <td>
 
-<a href="https://github.com/maroofiums/PDF-RAG-System">
+<a href="https://github.com/maroofiums/AI-Resume-Screening-Platform">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-pdf-rag-dark.svg">
-  <img src="assets/proj-pdf-rag-light.svg" alt="PDF RAG System. Open the repository." width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-resume-screening-dark.svg">
+  <img src="assets/proj-resume-screening-light.svg" alt="AI Resume Screening Platform. Open the repository." width="400">
 </picture>
 </a>
 
@@ -62,20 +84,20 @@ I am a machine learning engineer who works on language models that have to run o
 <tr>
 <td>
 
-<a href="https://github.com/maroofiums/Burnout-Prediction">
+<a href="https://github.com/maroofiums/Movie-Recommender">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-burnout-dark.svg">
-  <img src="assets/proj-burnout-light.svg" alt="BurnoutCompass AI. Open the repository." width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-movie-recommender-dark.svg">
+  <img src="assets/proj-movie-recommender-light.svg" alt="Movie Recommender. Open the repository." width="400">
 </picture>
 </a>
 
 </td>
 <td>
 
-<a href="https://github.com/maroofiums/LayaFlow">
+<a href="https://github.com/maroofiums/HAR-Activity-Recognition">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-layaflow-dark.svg">
-  <img src="assets/proj-layaflow-light.svg" alt="LayaFlow. Open the repository." width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-har-dark.svg">
+  <img src="assets/proj-har-light.svg" alt="Human Activity Recognition. Open the repository." width="400">
 </picture>
 </a>
 
@@ -94,18 +116,16 @@ I am a machine learning engineer who works on language models that have to run o
 </td>
 <td>
 
-<a href="https://github.com/maroofiums/Neural-Network-From-Scratch">
+<a href="https://github.com/maroofiums/LayaFlow">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-nn-scratch-dark.svg">
-  <img src="assets/proj-nn-scratch-light.svg" alt="Neural Network from Scratch. Open the repository." width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-layaflow-dark.svg">
+  <img src="assets/proj-layaflow-light.svg" alt="LayaFlow. Open the repository." width="400">
 </picture>
 </a>
 
 </td>
 </tr>
 </table>
-
-BurnoutCompass AI also has a [live demo](https://burnout-compass.vercel.app/).
 
 <details>
 <summary>All projects by area</summary>
@@ -122,9 +142,10 @@ BurnoutCompass AI also has a [live demo](https://burnout-compass.vercel.app/).
 
 **Backend systems and APIs**
 
+- [AI Resume Screening Platform](https://github.com/maroofiums/AI-Resume-Screening-Platform): semantic resume ranking with Django and Celery
 - [LayaFlow](https://github.com/maroofiums/LayaFlow): decision and workflow engine
 - [CognifyAI](https://github.com/maroofiums/CognifyAI): AI code review platform
-- [BurnoutCompass AI](https://github.com/maroofiums/Burnout-Prediction): burnout risk prediction with SHAP
+- [BurnoutCompass AI](https://github.com/maroofiums/Burnout-Prediction): burnout risk prediction with SHAP, with a [live demo](https://burnout-compass.vercel.app/)
 - [Smart Task Manager](https://github.com/maroofiums/smart_task_manager): NLP task prioritization
 - [Stock Price Tracker API](https://github.com/maroofiums/Stock-Price-Tracker-API): quotes and technical indicators
 - [Loan Prediction API](https://github.com/maroofiums/loan-prediction-api): credit risk scoring service
@@ -145,6 +166,8 @@ BurnoutCompass AI also has a [live demo](https://burnout-compass.vercel.app/).
 - [MNIST Digit Classifier](https://github.com/maroofiums/MNIST-Digit-Classifier): CNN with a drawing canvas
 - [BERT News Topic Classifier](https://github.com/maroofiums/News-Topic-Classification-using-BERT): fine-tuned BERT on BBC News
 - [Neural Network from Scratch](https://github.com/maroofiums/Neural-Network-From-Scratch): NumPy autograd and optimizers
+- [Transformer from Scratch](https://github.com/maroofiums/Transformer-from-Scratch): English to French translation Transformer
+- [Artificial Life](https://github.com/maroofiums/Artificial-Life): multi-species evolution simulation with neural brains
 
 **Machine learning and data science**
 
