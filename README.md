@@ -224,5 +224,5 @@ I am a machine learning engineer who works on language models that have to run o
 - LinkedIn: [linkedin.com/in/maroofiums](https://www.linkedin.com/in/maroofiums/)
 - Kaggle: [kaggle.com/maroofiums](https://www.kaggle.com/maroofiums)
 - LeetCode: [leetcode.com/u/maroofiums](https://leetcode.com/u/maroofiums/)
-- Hugging Face: [huggingface.co/maroof2424](https://huggingface.co/maroof2424)
+- Hugging Face: [huggingface.co/maroofiums](https://huggingface.co/maroofiums)
 - Portfolio: [maroofiums.vercel.app](https://maroofiums.vercel.app)
