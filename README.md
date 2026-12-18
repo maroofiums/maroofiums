@@ -210,7 +210,7 @@ I am a machine learning engineer who works on language models that have to run o
 <!-- RECENT:START -->
 | Repository | Language | Last push |
 | --- | --- | --- |
-| [**throvex**](https://github.com/maroofiums/throvex) | Python | 14 Dec 2026 |
+| [**throvex**](https://github.com/maroofiums/throvex) | Python | 17 Dec 2026 |
 | [**Multi-Model-Inference-Server**](https://github.com/maroofiums/Multi-Model-Inference-Server) | Python | 12 Dec 2026 |
 | [**Universal-Development-Ecosystem**](https://github.com/maroofiums/Universal-Development-Ecosystem) | - | 02 Dec 2026 |
 | [**santa-elf-calculator**](https://github.com/maroofiums/santa-elf-calculator) | Python | 24 Nov 2026 |
