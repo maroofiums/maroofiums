@@ -6,7 +6,7 @@
 
 <a href="#abstract">Abstract</a> | <a href="#research">Research</a> | <a href="#selected-projects">Projects</a> | <a href="#stack">Stack</a> | <a href="#activity">Activity</a> | <a href="#contact">Contact</a>
 </div>
-
+ 
 ## Abstract
 
 I am a machine learning engineer who works on language models that have to run on modest hardware. My preprints cover CPU-side quantization for text-to-SQL, repository maps that help a small local model find the code it needs to edit, and a learned replacement for the softmax in attention. Around that research I build the services that make models usable: retrieval systems, inference APIs and small full-stack products.
