@@ -3,7 +3,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img src="assets/header-light.svg" alt="Muhammad Maroof, @maroofiums. Typed introduction and a training-loss figure." width="830">
 </picture>
-
+ 
 <a href="#abstract">Abstract</a> | <a href="#research">Research</a> | <a href="#selected-projects">Projects</a> | <a href="#stack">Stack</a> | <a href="#activity">Activity</a> | <a href="#contact">Contact</a>
 </div>
  
