@@ -210,12 +210,12 @@ I am a machine learning engineer who works on language models that have to run o
 <!-- RECENT:START -->
 | Repository | Language | Last push |
 | --- | --- | --- |
+| [**archivist-throvex**](https://github.com/maroofiums/archivist-throvex) | TypeScript | 25 Dec 2026 |
 | [**throvex**](https://github.com/maroofiums/throvex) | Python | 23 Dec 2026 |
 | [**Multi-Model-Inference-Server**](https://github.com/maroofiums/Multi-Model-Inference-Server) | Python | 12 Dec 2026 |
 | [**Universal-Development-Ecosystem**](https://github.com/maroofiums/Universal-Development-Ecosystem) | - | 02 Dec 2026 |
 | [**santa-elf-calculator**](https://github.com/maroofiums/santa-elf-calculator) | Python | 24 Nov 2026 |
 | [**BizPilot-AI**](https://github.com/maroofiums/BizPilot-AI) | Python | 18 Nov 2026 |
-| [**Assistant**](https://github.com/maroofiums/Assistant) | Python | 13 Nov 2026 |
 <!-- RECENT:END -->
 
 ## Contact
